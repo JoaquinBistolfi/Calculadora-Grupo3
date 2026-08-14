@@ -17,11 +17,20 @@ public class Addition
        return a + b;
    }
 }
-
+//Resta
 public class Subtraction
 {
    public static int Subtract(int a, int b)
    {
        return a - b;
    }
+}
+
+//Division
+public class Division
+{
+    public static double Divide(int a, int b)
+    {
+        return (double)a / b;
+    }
 }
