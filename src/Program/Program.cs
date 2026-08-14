@@ -25,6 +25,7 @@ public class Subtraction
        return a - b;
    }
 }
+// Esta clase implementa la operacion multiplica
 public class Multiplication
 {
     public static int Multiply(int a, int b)
