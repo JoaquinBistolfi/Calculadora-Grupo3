@@ -30,9 +30,17 @@ public class Subtraction
 //Division
 public class Division
 {
-    public static double Divide(int a, int b)
+    public static string Divide(int a, int b)
     {
-        return (double)a / b;
+        //Funcion para que no se pueda dividir entre 0
+        if (b == 0)
+        {
+            return "No se puede dividir entre 0";
+        }
+
+        return ((double)a / b).ToString();
+    }
+}
 
 // Esta clase implementa la operacion multiplica
 public class Multiplication
